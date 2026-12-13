@@ -35,3 +35,7 @@ Portadas de proyectos sustituidas por las imágenes aportadas, con proporciones 
 
 ## 5.0
 Se retira la sección de proyectos destacados conceptuales y su enlace de navegación. Se mantienen los proyectos realizados y sus enlaces externos. Se amplía la sección Herramientas en español e inglés.
+
+## Software Engineering Edition (7.0)
+
+Featured Nero Business case study: `nero-business.html`. Includes bilingual project overview, architecture, validation and limitations. The preview is a conceptual illustration, not a screenshot.
