@@ -170,3 +170,25 @@ body::before{z-index:-3;opacity:1;background:radial-gradient(ellipse at 50% 30%,
 
 /* 7.0 — Software Engineering case study */
 .nb-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px);align-items:center;margin:32px 0;padding:clamp(20px,3vw,40px);border:1px solid #9cae8b88}.nb-copy{min-width:0}.nb-copy h3{font-size:clamp(28px,4vw,48px);margin:8px 0}.nb-visual{position:relative;isolation:isolate;overflow:hidden;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;background:radial-gradient(ellipse at center,#344334,#0a0e0c 65%);border:1px solid #9eaf8e66;border-radius:16px;color:#e5eadf}.nb-orbit{position:absolute;z-index:-1;width:220px;height:220px;border:1px solid #a9bb9270;transform:rotate(30deg);border-radius:35%;box-shadow:0 0 40px #a0b68b22,inset 0 0 40px #a0b68b22}.nb-mark{font-size:72px;font-weight:700;line-height:1;background:linear-gradient(120deg,#fff,#829479,#dce4d6);background-clip:text;color:transparent}.nb-visual strong{letter-spacing:.14em}.nb-visual small{letter-spacing:.12em;font-size:10px}.nb-bars{display:flex;gap:6px;align-items:end;height:38px}.nb-bars i{width:13px;height:35%;background:linear-gradient(#c7d6b7,#43563b);border-radius:2px}.nb-bars i:nth-child(2){height:65%}.nb-bars i:nth-child(3){height:45%}.nb-bars i:nth-child(4){height:85%}.nb-bars i:nth-child(5){height:100%}.nb-metrics,.nb-actions{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.nb-metrics>span{padding:8px 12px;border:1px solid #a3b29366;border-radius:8px;color:#e4ebdd}.nb-note{display:block;color:#c3cdbd;font-size:12px}.nb-case{padding-top:120px}.nb-case h1{font-size:clamp(36px,7vw,76px);margin:20px 0}.nb-case .nb-visual{margin:28px 0;min-height:320px}.nb-case-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:36px 0}.nb-case-grid h2{font-size:clamp(20px,3vw,28px)}@media(max-width:760px){.nb-feature,.nb-case-grid{grid-template-columns:1fr}.nb-actions .btn{max-width:100%;white-space:normal}.nb-case{padding-top:100px}}
+
+/* NERO Commerce — case-study integration. Scoped to preserve existing design. */
+.nc-feature,.nc-case .tile{min-width:0}
+.nc-feature{transform:none!important}
+.nc-figure{margin:0;min-width:0}
+.nc-visual{position:relative;isolation:isolate;overflow:hidden;display:grid;align-content:center;justify-items:center;min-height:300px;aspect-ratio:1.15;gap:8px;padding:20px 12px;border:1px solid #a8bb9970;border-radius:16px;background:radial-gradient(ellipse at 50% 48%,#63816630,transparent 58%),linear-gradient(0deg,#060907f2,#080c0a30 70%),url('img/nero-commerce-obsidian.webp') center/cover;color:#edf2e8}
+.nc-product-art{height:clamp(180px,24vw,335px);width:100%;display:grid;place-items:center;min-width:0}
+.nc-visual .nc-product-art img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;aspect-ratio:auto;margin:0;border:0;border-radius:0;filter:drop-shadow(0 15px 20px #0009);transform:none!important}
+.nc-visual-label{display:grid;gap:3px;justify-items:center;text-align:center;letter-spacing:.12em;font-size:clamp(12px,1.4vw,16px)}
+.nc-visual-label span{color:#c2d2bd;font-size:10px;letter-spacing:.055em}
+.nc-figure figcaption{margin-top:8px}
+.nc-feature .nb-actions .btn,.nc-case .nb-actions .btn{max-width:100%;white-space:normal}
+.nc-demo-note{color:#d0dec9!important;border-left:2px solid #92b28a;padding-left:12px;font-size:.92rem}
+.nc-case .nc-figure{max-width:880px;margin:24px auto}
+.nc-case .nc-visual{aspect-ratio:2;min-height:300px}
+.nc-case .nc-product-art{height:clamp(220px,29vw,390px)}
+.nc-case .nb-case-grid .tile{transform:none!important}
+.nc-case .nc-walkthrough{margin:24px 0;padding:clamp(16px,3vw,30px)}
+.nc-case .nc-walkthrough h2{font-size:clamp(22px,3vw,32px)}
+.nc-case .nc-walkthrough ol{padding-left:1.4em;margin:18px 0}
+.nc-case .nc-walkthrough li{padding-left:6px;margin:10px 0}
+@media(max-width:760px){.nc-case .nc-visual{aspect-ratio:1.15;min-height:270px}.nc-case .nc-product-art,.nc-product-art{height:clamp(150px,55vw,300px)}.nc-feature .nb-actions,.nc-case .nb-actions{display:flex;flex-wrap:wrap}.nc-feature .nb-copy p{padding-right:0}}

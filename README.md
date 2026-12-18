@@ -39,3 +39,9 @@ Se retira la sección de proyectos destacados conceptuales y su enlace de navega
 ## Software Engineering Edition (7.0)
 
 Featured Nero Business case study: `nero-business.html`. Includes bilingual project overview, architecture, validation and limitations. The preview is a conceptual illustration, not a screenshot.
+
+## 7.1 — Nero Commerce integration
+
+New bilingual Nero Commerce case study (`nero-commerce.html`), featured project alongside Nero Business and a related link on the online-store service page. The published [Vercel demo](https://nero-commerce.vercel.app/) uses synthetic browser-local data and simulated payments, independently of the original full-stack backend. Showcase 1.0 passed 17/17 automated tests and the Next.js production build. The case-study images are existing product artwork, not screenshots. No private source, credentials, environment configuration, CV or certification files have been changed.
+
+Install the patch over the corresponding 7.0 site (the version with Nero Business). Open `index.html` with Live Server. The site remains static and requires no build or new environment variables.
