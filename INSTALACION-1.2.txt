@@ -1,0 +1,13 @@
+NERO WEBSITE — PLATINUM COMPACT 1.2
+Parche incremental para la versión 1.1.
+
+1. Extraer index.html y style.css en la raíz del proyecto existente.
+2. Aceptar el reemplazo de ambos archivos.
+3. Abrir index.html con Live Server y recargar con Ctrl+F5.
+4. Comprobar los filtros Todos, Sistemas, Sitios web y Videojuegos.
+5. Opcional: ejecutar node --test tests/contact.test.mjs y node scripts/build.mjs.
+
+No borrar ni reemplazar img/, script.js, contact.js, functions/, server/ o los casos de estudio.
+Se conservan los seis proyectos y todos sus enlaces originales.
+Pruebas de Chromium sobre HTML/CSS del parche: 1440, 768, 390 y 320 px; filtros y columnas correctos, sin desbordamiento de la sección.
+Los recursos originales (img/ y script.js) no están incluidos en el parche base 1.1, por lo que no se verificó la composición con esos recursos ni el cambio de idioma en vivo.

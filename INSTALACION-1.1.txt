@@ -1,0 +1,5 @@
+Extraer en la raíz de neroProyect-website, reemplazar archivos.
+Eliminar de la raíz unicode-studios.html, little-saints.html y puppilove.html si existen (no los repositorios).
+Ejecutar node --test tests/contact.test.mjs y node scripts/build.mjs.
+Parche acumulativo sobre la base original o 1.0. No modifica imágenes originales ni el backend 1.0.
+Validación: 6 pruebas API y build correctos. No se ha realizado prueba visual en navegador ni envío real.
